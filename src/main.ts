@@ -1,134 +1,134 @@
 import "./styles.css";
 
-import projectArt26Hero from "./assets/projects/art-project-26/art-project-26-01-hero.jpg";
-import projectArt26Image02 from "./assets/projects/art-project-26/art-project-26-02.jpg";
-import projectArt26Image03 from "./assets/projects/art-project-26/art-project-26-03.jpg";
-import projectArt26Image04 from "./assets/projects/art-project-26/art-project-26-04.jpg";
-import projectArt26Image05 from "./assets/projects/art-project-26/art-project-26-05.jpg";
-import projectArt26Image06 from "./assets/projects/art-project-26/art-project-26-06.jpg";
-import projectArt26Image07 from "./assets/projects/art-project-26/art-project-26-07.jpg";
-import projectArt26Image08 from "./assets/projects/art-project-26/art-project-26-08.jpg";
-import projectArt26Image09 from "./assets/projects/art-project-26/art-project-26-09.jpg";
-import projectArt26Image10 from "./assets/projects/art-project-26/art-project-26-10.jpg";
-import projectArt25Hero from "./assets/projects/art-project-25/art-project-25-01-hero.jpg";
-import projectArt25Image02 from "./assets/projects/art-project-25/art-project-25-02.jpg";
-import projectArt25Image03 from "./assets/projects/art-project-25/art-project-25-03.jpg";
-import projectArt25Image04 from "./assets/projects/art-project-25/art-project-25-04.jpg";
-import projectArt25Image05 from "./assets/projects/art-project-25/art-project-25-05.jpg";
-import projectArt25Image06 from "./assets/projects/art-project-25/art-project-25-06.jpg";
-import projectArt25Image07 from "./assets/projects/art-project-25/art-project-25-07.jpg";
-import projectArt25Image08 from "./assets/projects/art-project-25/art-project-25-08.jpg";
-import projectArt25Image09 from "./assets/projects/art-project-25/art-project-25-09.jpg";
-import projectArt25Image10 from "./assets/projects/art-project-25/art-project-25-10.jpg";
-import projectArt24Hero from "./assets/projects/art-project-24/art-project-24-01-hero.jpg";
-import projectArt24Image02 from "./assets/projects/art-project-24/art-project-24-02.jpg";
-import projectArt24Image03 from "./assets/projects/art-project-24/art-project-24-03.jpg";
-import projectArt24Image04 from "./assets/projects/art-project-24/art-project-24-04.jpg";
-import projectArt24Image05 from "./assets/projects/art-project-24/art-project-24-05.jpg";
-import projectArt24Image06 from "./assets/projects/art-project-24/art-project-24-06.jpg";
-import projectArt24Image07 from "./assets/projects/art-project-24/art-project-24-07.jpg";
-import projectArt24Image08 from "./assets/projects/art-project-24/art-project-24-08.jpg";
-import projectArt24Image09 from "./assets/projects/art-project-24/art-project-24-09.jpg";
-import projectArt24Image10 from "./assets/projects/art-project-24/art-project-24-10.jpg";
-import projectPiecesFetichesHero from "./assets/projects/pieces-fetiches/pieces-fetiches-01-hero.jpg";
-import projectPiecesFetichesImage02 from "./assets/projects/pieces-fetiches/pieces-fetiches-02.jpg";
-import projectPiecesFetichesImage03 from "./assets/projects/pieces-fetiches/pieces-fetiches-03.jpg";
-import projectPiecesFetichesImage04 from "./assets/projects/pieces-fetiches/pieces-fetiches-04.jpg";
-import projectPiecesFetichesImage05 from "./assets/projects/pieces-fetiches/pieces-fetiches-05.jpg";
-import projectPiecesFetichesImage06 from "./assets/projects/pieces-fetiches/pieces-fetiches-06.jpg";
-import projectPiecesFetichesImage07 from "./assets/projects/pieces-fetiches/pieces-fetiches-07.jpg";
-import projectPiecesFetichesImage08 from "./assets/projects/pieces-fetiches/pieces-fetiches-08.jpg";
-import projectPiecesFetichesImage09 from "./assets/projects/pieces-fetiches/pieces-fetiches-09.jpg";
-import projectPiecesFetichesImage10 from "./assets/projects/pieces-fetiches/pieces-fetiches-10.jpg";
-import projectSunsetBoulevardHero from "./assets/projects/sunset-boulevard/sunset-boulevard-01-hero.jpg";
-import projectSunsetBoulevardImage02 from "./assets/projects/sunset-boulevard/sunset-boulevard-02.jpg";
-import projectSunsetBoulevardImage03 from "./assets/projects/sunset-boulevard/sunset-boulevard-03.jpg";
-import projectSunsetBoulevardImage04 from "./assets/projects/sunset-boulevard/sunset-boulevard-04.jpg";
-import projectSunsetBoulevardImage05 from "./assets/projects/sunset-boulevard/sunset-boulevard-05.jpg";
-import projectSunsetBoulevardImage06 from "./assets/projects/sunset-boulevard/sunset-boulevard-06.jpg";
-import projectSunsetBoulevardImage07 from "./assets/projects/sunset-boulevard/sunset-boulevard-07.jpg";
-import projectSunsetBoulevardImage08 from "./assets/projects/sunset-boulevard/sunset-boulevard-08.jpg";
-import projectSunsetBoulevardImage09 from "./assets/projects/sunset-boulevard/sunset-boulevard-09.jpg";
-import projectSunsetBoulevardImage10 from "./assets/projects/sunset-boulevard/sunset-boulevard-10.jpg";
-import projectSunsetBoulevardImage11 from "./assets/projects/sunset-boulevard/sunset-boulevard-11.jpg";
-import projectArt26ArchiveHero from "./assets/projects/art-project-26-archive/art-project-26-archive-01-hero.jpg";
-import projectArt26ArchiveImage02 from "./assets/projects/art-project-26-archive/art-project-26-archive-02.jpg";
-import projectArt26ArchiveImage03 from "./assets/projects/art-project-26-archive/art-project-26-archive-03.jpg";
-import projectArt26ArchiveImage04 from "./assets/projects/art-project-26-archive/art-project-26-archive-04.jpg";
-import projectArt26ArchiveImage05 from "./assets/projects/art-project-26-archive/art-project-26-archive-05.jpg";
-import projectArt26ArchiveImage06 from "./assets/projects/art-project-26-archive/art-project-26-archive-06.jpg";
-import projectArt26ArchiveImage07 from "./assets/projects/art-project-26-archive/art-project-26-archive-07.jpg";
-import projectArt26ArchiveImage08 from "./assets/projects/art-project-26-archive/art-project-26-archive-08.jpg";
-import projectArt26ArchiveImage09 from "./assets/projects/art-project-26-archive/art-project-26-archive-09.jpg";
-import projectArt26ArchiveImage10 from "./assets/projects/art-project-26-archive/art-project-26-archive-10.jpg";
-import projectArt26ArchiveImage11 from "./assets/projects/art-project-26-archive/art-project-26-archive-11.jpg";
-import projectArt26ExtraHero from "./assets/projects/art-project-26-extra/art-project-26-extra-01-hero.jpg";
-import projectArt26ExtraImage02 from "./assets/projects/art-project-26-extra/art-project-26-extra-02.jpg";
-import projectArt26ExtraImage03 from "./assets/projects/art-project-26-extra/art-project-26-extra-03.jpg";
-import projectArt26ExtraImage04 from "./assets/projects/art-project-26-extra/art-project-26-extra-04.jpg";
-import projectArt26ExtraImage05 from "./assets/projects/art-project-26-extra/art-project-26-extra-05.jpg";
-import projectArt26ExtraImage06 from "./assets/projects/art-project-26-extra/art-project-26-extra-06.jpg";
-import projectArt26ExtraImage07 from "./assets/projects/art-project-26-extra/art-project-26-extra-07.jpg";
-import projectArt26ExtraImage08 from "./assets/projects/art-project-26-extra/art-project-26-extra-08.jpg";
-import projectArt26ExtraImage09 from "./assets/projects/art-project-26-extra/art-project-26-extra-09.jpg";
-import projectArt26ExtraImage10 from "./assets/projects/art-project-26-extra/art-project-26-extra-10.jpg";
-import projectSoFarCampaignHero from "./assets/projects/so-far-campaign/so-far-campaign-01-hero.jpg";
-import projectSoFarCampaignImage02 from "./assets/projects/so-far-campaign/so-far-campaign-02.jpg";
-import projectSoFarCampaignImage03 from "./assets/projects/so-far-campaign/so-far-campaign-03.jpg";
-import projectSoFarCampaignImage04 from "./assets/projects/so-far-campaign/so-far-campaign-04.jpg";
-import projectSoFarCampaignImage05 from "./assets/projects/so-far-campaign/so-far-campaign-05.jpg";
-import projectSoFarCampaignImage06 from "./assets/projects/so-far-campaign/so-far-campaign-06.jpg";
-import projectSoFarCampaignImage07 from "./assets/projects/so-far-campaign/so-far-campaign-07.jpg";
-import projectSoFarCampaignImage08 from "./assets/projects/so-far-campaign/so-far-campaign-08.jpg";
-import projectSoFarCampaignImage09 from "./assets/projects/so-far-campaign/so-far-campaign-09.jpg";
-import projectSoFarCampaignImage10 from "./assets/projects/so-far-campaign/so-far-campaign-10.jpg";
-import projectSoFarLookbookHero from "./assets/projects/so-far-lookbook/so-far-lookbook-01-hero.jpg";
-import projectSoFarLookbookImage02 from "./assets/projects/so-far-lookbook/so-far-lookbook-02.jpg";
-import projectSoFarLookbookImage03 from "./assets/projects/so-far-lookbook/so-far-lookbook-03.jpg";
-import projectSoFarLookbookImage04 from "./assets/projects/so-far-lookbook/so-far-lookbook-04.jpg";
-import projectSoFarLookbookImage05 from "./assets/projects/so-far-lookbook/so-far-lookbook-05.jpg";
-import projectSoFarLookbookImage06 from "./assets/projects/so-far-lookbook/so-far-lookbook-06.jpg";
-import projectSoFarLookbookImage07 from "./assets/projects/so-far-lookbook/so-far-lookbook-07.jpg";
-import projectSoFarLookbookImage08 from "./assets/projects/so-far-lookbook/so-far-lookbook-08.jpg";
-import projectSoFarLookbookImage09 from "./assets/projects/so-far-lookbook/so-far-lookbook-09.jpg";
-import projectSoFarLookbookImage10 from "./assets/projects/so-far-lookbook/so-far-lookbook-10.jpg";
-import projectSoFarLookbookImage11 from "./assets/projects/so-far-lookbook/so-far-lookbook-11.jpg";
-import projectAnnukoLookbookHero from "./assets/projects/annuko-lookbook/annuko-lookbook-01-hero.jpg";
-import projectAnnukoLookbookImage02 from "./assets/projects/annuko-lookbook/annuko-lookbook-02.jpg";
-import projectAnnukoLookbookImage03 from "./assets/projects/annuko-lookbook/annuko-lookbook-03.jpg";
-import projectAnnukoLookbookImage04 from "./assets/projects/annuko-lookbook/annuko-lookbook-04.jpg";
-import projectAnnukoLookbookImage05 from "./assets/projects/annuko-lookbook/annuko-lookbook-05.jpg";
-import projectAnnukoLookbookImage06 from "./assets/projects/annuko-lookbook/annuko-lookbook-06.jpg";
-import projectAnnukoLookbookImage07 from "./assets/projects/annuko-lookbook/annuko-lookbook-07.jpg";
-import projectAnnukoLookbookImage08 from "./assets/projects/annuko-lookbook/annuko-lookbook-08.jpg";
-import projectAnnukoLookbookImage09 from "./assets/projects/annuko-lookbook/annuko-lookbook-09.jpg";
-import projectAnnukoLookbook2025Hero from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-01-hero.jpg";
-import projectAnnukoLookbook2025Image02 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-02.jpg";
-import projectAnnukoLookbook2025Image03 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-03.jpg";
-import projectAnnukoLookbook2025Image04 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-04.jpg";
-import projectAnnukoLookbook2025Image05 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-05.jpg";
-import projectAnnukoLookbook2025Image06 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-06.jpg";
-import projectAnnukoLookbook2025Image07 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-07.jpg";
-import projectAnnukoLookbook2025Image08 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-08.jpg";
-import projectAnnukoLookbook2025Image09 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-09.jpg";
-import projectAnnukoLookbook2025Image10 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-10.jpg";
-import projectAnnukoCampaign25Hero from "./assets/projects/annuko-campaign-25/annuko-campaign-25-01-hero.jpg";
-import projectAnnukoCampaign25Image02 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-02.jpg";
-import projectAnnukoCampaign25Image03 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-03.jpg";
-import projectAnnukoCampaign25Image04 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-04.jpg";
-import projectAnnukoCampaign25Image05 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-05.jpg";
-import projectAnnukoCampaign25Image06 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-06.jpg";
-import projectAnnukoCampaign25Image07 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-07.jpg";
-import projectAnnukoCampaign25ExtraHero from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-01-hero.jpg";
-import projectAnnukoCampaign25ExtraImage02 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-02.jpg";
-import projectAnnukoCampaign25ExtraImage03 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-03.jpg";
-import projectAnnukoCampaign25ExtraImage04 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-04.jpg";
-import projectAnnukoCampaign25ExtraImage05 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-05.jpg";
-import projectAnnukoCampaign25ExtraImage06 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-06.jpg";
-import projectAnnukoCampaign25ExtraImage07 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-07.jpg";
-import projectAnnukoCampaign25ExtraImage08 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-08.jpg";
-import projectAnnukoCampaign25ExtraImage09 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-09.jpg";
-import projectAnnukoCampaign25ExtraImage10 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-10.jpg";
+import projectArt26Hero from "./assets/projects/art-project-26/art-project-26-01-hero.webp";
+import projectArt26Image02 from "./assets/projects/art-project-26/art-project-26-02.webp";
+import projectArt26Image03 from "./assets/projects/art-project-26/art-project-26-03.webp";
+import projectArt26Image04 from "./assets/projects/art-project-26/art-project-26-04.webp";
+import projectArt26Image05 from "./assets/projects/art-project-26/art-project-26-05.webp";
+import projectArt26Image06 from "./assets/projects/art-project-26/art-project-26-06.webp";
+import projectArt26Image07 from "./assets/projects/art-project-26/art-project-26-07.webp";
+import projectArt26Image08 from "./assets/projects/art-project-26/art-project-26-08.webp";
+import projectArt26Image09 from "./assets/projects/art-project-26/art-project-26-09.webp";
+import projectArt26Image10 from "./assets/projects/art-project-26/art-project-26-10.webp";
+import projectArt25Hero from "./assets/projects/art-project-25/art-project-25-01-hero.webp";
+import projectArt25Image02 from "./assets/projects/art-project-25/art-project-25-02.webp";
+import projectArt25Image03 from "./assets/projects/art-project-25/art-project-25-03.webp";
+import projectArt25Image04 from "./assets/projects/art-project-25/art-project-25-04.webp";
+import projectArt25Image05 from "./assets/projects/art-project-25/art-project-25-05.webp";
+import projectArt25Image06 from "./assets/projects/art-project-25/art-project-25-06.webp";
+import projectArt25Image07 from "./assets/projects/art-project-25/art-project-25-07.webp";
+import projectArt25Image08 from "./assets/projects/art-project-25/art-project-25-08.webp";
+import projectArt25Image09 from "./assets/projects/art-project-25/art-project-25-09.webp";
+import projectArt25Image10 from "./assets/projects/art-project-25/art-project-25-10.webp";
+import projectArt24Hero from "./assets/projects/art-project-24/art-project-24-01-hero.webp";
+import projectArt24Image02 from "./assets/projects/art-project-24/art-project-24-02.webp";
+import projectArt24Image03 from "./assets/projects/art-project-24/art-project-24-03.webp";
+import projectArt24Image04 from "./assets/projects/art-project-24/art-project-24-04.webp";
+import projectArt24Image05 from "./assets/projects/art-project-24/art-project-24-05.webp";
+import projectArt24Image06 from "./assets/projects/art-project-24/art-project-24-06.webp";
+import projectArt24Image07 from "./assets/projects/art-project-24/art-project-24-07.webp";
+import projectArt24Image08 from "./assets/projects/art-project-24/art-project-24-08.webp";
+import projectArt24Image09 from "./assets/projects/art-project-24/art-project-24-09.webp";
+import projectArt24Image10 from "./assets/projects/art-project-24/art-project-24-10.webp";
+import projectPiecesFetichesHero from "./assets/projects/pieces-fetiches/pieces-fetiches-01-hero.webp";
+import projectPiecesFetichesImage02 from "./assets/projects/pieces-fetiches/pieces-fetiches-02.webp";
+import projectPiecesFetichesImage03 from "./assets/projects/pieces-fetiches/pieces-fetiches-03.webp";
+import projectPiecesFetichesImage04 from "./assets/projects/pieces-fetiches/pieces-fetiches-04.webp";
+import projectPiecesFetichesImage05 from "./assets/projects/pieces-fetiches/pieces-fetiches-05.webp";
+import projectPiecesFetichesImage06 from "./assets/projects/pieces-fetiches/pieces-fetiches-06.webp";
+import projectPiecesFetichesImage07 from "./assets/projects/pieces-fetiches/pieces-fetiches-07.webp";
+import projectPiecesFetichesImage08 from "./assets/projects/pieces-fetiches/pieces-fetiches-08.webp";
+import projectPiecesFetichesImage09 from "./assets/projects/pieces-fetiches/pieces-fetiches-09.webp";
+import projectPiecesFetichesImage10 from "./assets/projects/pieces-fetiches/pieces-fetiches-10.webp";
+import projectSunsetBoulevardHero from "./assets/projects/sunset-boulevard/sunset-boulevard-01-hero.webp";
+import projectSunsetBoulevardImage02 from "./assets/projects/sunset-boulevard/sunset-boulevard-02.webp";
+import projectSunsetBoulevardImage03 from "./assets/projects/sunset-boulevard/sunset-boulevard-03.webp";
+import projectSunsetBoulevardImage04 from "./assets/projects/sunset-boulevard/sunset-boulevard-04.webp";
+import projectSunsetBoulevardImage05 from "./assets/projects/sunset-boulevard/sunset-boulevard-05.webp";
+import projectSunsetBoulevardImage06 from "./assets/projects/sunset-boulevard/sunset-boulevard-06.webp";
+import projectSunsetBoulevardImage07 from "./assets/projects/sunset-boulevard/sunset-boulevard-07.webp";
+import projectSunsetBoulevardImage08 from "./assets/projects/sunset-boulevard/sunset-boulevard-08.webp";
+import projectSunsetBoulevardImage09 from "./assets/projects/sunset-boulevard/sunset-boulevard-09.webp";
+import projectSunsetBoulevardImage10 from "./assets/projects/sunset-boulevard/sunset-boulevard-10.webp";
+import projectSunsetBoulevardImage11 from "./assets/projects/sunset-boulevard/sunset-boulevard-11.webp";
+import projectArt26ArchiveHero from "./assets/projects/art-project-26-archive/art-project-26-archive-01-hero.webp";
+import projectArt26ArchiveImage02 from "./assets/projects/art-project-26-archive/art-project-26-archive-02.webp";
+import projectArt26ArchiveImage03 from "./assets/projects/art-project-26-archive/art-project-26-archive-03.webp";
+import projectArt26ArchiveImage04 from "./assets/projects/art-project-26-archive/art-project-26-archive-04.webp";
+import projectArt26ArchiveImage05 from "./assets/projects/art-project-26-archive/art-project-26-archive-05.webp";
+import projectArt26ArchiveImage06 from "./assets/projects/art-project-26-archive/art-project-26-archive-06.webp";
+import projectArt26ArchiveImage07 from "./assets/projects/art-project-26-archive/art-project-26-archive-07.webp";
+import projectArt26ArchiveImage08 from "./assets/projects/art-project-26-archive/art-project-26-archive-08.webp";
+import projectArt26ArchiveImage09 from "./assets/projects/art-project-26-archive/art-project-26-archive-09.webp";
+import projectArt26ArchiveImage10 from "./assets/projects/art-project-26-archive/art-project-26-archive-10.webp";
+import projectArt26ArchiveImage11 from "./assets/projects/art-project-26-archive/art-project-26-archive-11.webp";
+import projectArt26ExtraHero from "./assets/projects/art-project-26-extra/art-project-26-extra-01-hero.webp";
+import projectArt26ExtraImage02 from "./assets/projects/art-project-26-extra/art-project-26-extra-02.webp";
+import projectArt26ExtraImage03 from "./assets/projects/art-project-26-extra/art-project-26-extra-03.webp";
+import projectArt26ExtraImage04 from "./assets/projects/art-project-26-extra/art-project-26-extra-04.webp";
+import projectArt26ExtraImage05 from "./assets/projects/art-project-26-extra/art-project-26-extra-05.webp";
+import projectArt26ExtraImage06 from "./assets/projects/art-project-26-extra/art-project-26-extra-06.webp";
+import projectArt26ExtraImage07 from "./assets/projects/art-project-26-extra/art-project-26-extra-07.webp";
+import projectArt26ExtraImage08 from "./assets/projects/art-project-26-extra/art-project-26-extra-08.webp";
+import projectArt26ExtraImage09 from "./assets/projects/art-project-26-extra/art-project-26-extra-09.webp";
+import projectArt26ExtraImage10 from "./assets/projects/art-project-26-extra/art-project-26-extra-10.webp";
+import projectSoFarCampaignHero from "./assets/projects/so-far-campaign/so-far-campaign-01-hero.webp";
+import projectSoFarCampaignImage02 from "./assets/projects/so-far-campaign/so-far-campaign-02.webp";
+import projectSoFarCampaignImage03 from "./assets/projects/so-far-campaign/so-far-campaign-03.webp";
+import projectSoFarCampaignImage04 from "./assets/projects/so-far-campaign/so-far-campaign-04.webp";
+import projectSoFarCampaignImage05 from "./assets/projects/so-far-campaign/so-far-campaign-05.webp";
+import projectSoFarCampaignImage06 from "./assets/projects/so-far-campaign/so-far-campaign-06.webp";
+import projectSoFarCampaignImage07 from "./assets/projects/so-far-campaign/so-far-campaign-07.webp";
+import projectSoFarCampaignImage08 from "./assets/projects/so-far-campaign/so-far-campaign-08.webp";
+import projectSoFarCampaignImage09 from "./assets/projects/so-far-campaign/so-far-campaign-09.webp";
+import projectSoFarCampaignImage10 from "./assets/projects/so-far-campaign/so-far-campaign-10.webp";
+import projectSoFarLookbookHero from "./assets/projects/so-far-lookbook/so-far-lookbook-01-hero.webp";
+import projectSoFarLookbookImage02 from "./assets/projects/so-far-lookbook/so-far-lookbook-02.webp";
+import projectSoFarLookbookImage03 from "./assets/projects/so-far-lookbook/so-far-lookbook-03.webp";
+import projectSoFarLookbookImage04 from "./assets/projects/so-far-lookbook/so-far-lookbook-04.webp";
+import projectSoFarLookbookImage05 from "./assets/projects/so-far-lookbook/so-far-lookbook-05.webp";
+import projectSoFarLookbookImage06 from "./assets/projects/so-far-lookbook/so-far-lookbook-06.webp";
+import projectSoFarLookbookImage07 from "./assets/projects/so-far-lookbook/so-far-lookbook-07.webp";
+import projectSoFarLookbookImage08 from "./assets/projects/so-far-lookbook/so-far-lookbook-08.webp";
+import projectSoFarLookbookImage09 from "./assets/projects/so-far-lookbook/so-far-lookbook-09.webp";
+import projectSoFarLookbookImage10 from "./assets/projects/so-far-lookbook/so-far-lookbook-10.webp";
+import projectSoFarLookbookImage11 from "./assets/projects/so-far-lookbook/so-far-lookbook-11.webp";
+import projectAnnukoLookbookHero from "./assets/projects/annuko-lookbook/annuko-lookbook-01-hero.webp";
+import projectAnnukoLookbookImage02 from "./assets/projects/annuko-lookbook/annuko-lookbook-02.webp";
+import projectAnnukoLookbookImage03 from "./assets/projects/annuko-lookbook/annuko-lookbook-03.webp";
+import projectAnnukoLookbookImage04 from "./assets/projects/annuko-lookbook/annuko-lookbook-04.webp";
+import projectAnnukoLookbookImage05 from "./assets/projects/annuko-lookbook/annuko-lookbook-05.webp";
+import projectAnnukoLookbookImage06 from "./assets/projects/annuko-lookbook/annuko-lookbook-06.webp";
+import projectAnnukoLookbookImage07 from "./assets/projects/annuko-lookbook/annuko-lookbook-07.webp";
+import projectAnnukoLookbookImage08 from "./assets/projects/annuko-lookbook/annuko-lookbook-08.webp";
+import projectAnnukoLookbookImage09 from "./assets/projects/annuko-lookbook/annuko-lookbook-09.webp";
+import projectAnnukoLookbook2025Hero from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-01-hero.webp";
+import projectAnnukoLookbook2025Image02 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-02.webp";
+import projectAnnukoLookbook2025Image03 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-03.webp";
+import projectAnnukoLookbook2025Image04 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-04.webp";
+import projectAnnukoLookbook2025Image05 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-05.webp";
+import projectAnnukoLookbook2025Image06 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-06.webp";
+import projectAnnukoLookbook2025Image07 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-07.webp";
+import projectAnnukoLookbook2025Image08 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-08.webp";
+import projectAnnukoLookbook2025Image09 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-09.webp";
+import projectAnnukoLookbook2025Image10 from "./assets/projects/annuko-lookbook-2025/annuko-lookbook-2025-10.webp";
+import projectAnnukoCampaign25Hero from "./assets/projects/annuko-campaign-25/annuko-campaign-25-01-hero.webp";
+import projectAnnukoCampaign25Image02 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-02.webp";
+import projectAnnukoCampaign25Image03 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-03.webp";
+import projectAnnukoCampaign25Image04 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-04.webp";
+import projectAnnukoCampaign25Image05 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-05.webp";
+import projectAnnukoCampaign25Image06 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-06.webp";
+import projectAnnukoCampaign25Image07 from "./assets/projects/annuko-campaign-25/annuko-campaign-25-07.webp";
+import projectAnnukoCampaign25ExtraHero from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-01-hero.webp";
+import projectAnnukoCampaign25ExtraImage02 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-02.webp";
+import projectAnnukoCampaign25ExtraImage03 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-03.webp";
+import projectAnnukoCampaign25ExtraImage04 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-04.webp";
+import projectAnnukoCampaign25ExtraImage05 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-05.webp";
+import projectAnnukoCampaign25ExtraImage06 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-06.webp";
+import projectAnnukoCampaign25ExtraImage07 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-07.webp";
+import projectAnnukoCampaign25ExtraImage08 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-08.webp";
+import projectAnnukoCampaign25ExtraImage09 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-09.webp";
+import projectAnnukoCampaign25ExtraImage10 from "./assets/projects/annuko-campaign-25-extra/annuko-campaign-25-extra-10.webp";
 
 type ImageVariant = "portrait" | "landscape" | "square";
 type ProjectFilter = "art" | "brands" | "all";
@@ -835,7 +835,7 @@ const projectAnnukoCampaign25ExtraImages: ProjectImage[] = [
   },
 ];
 
-const projects: Project[] = [
+const staticProjects: Project[] = [
   {
     id: "art-project-26",
     title: "Art project 26",
@@ -981,6 +981,8 @@ const projects: Project[] = [
   },
 ];
 
+let projects: Project[] = [...staticProjects];
+
 const fallbackImageCount = 10;
 const app = document.querySelector<HTMLDivElement>("#app");
 let activeViewerProject: Project | null = null;
@@ -1066,7 +1068,8 @@ const getProjectImage = (project: Project, index: number): ProjectImage => {
   };
 };
 
-const getProjectFilter = (project: Project): ProjectFilter => (project.subtitle.toLowerCase() === "for brands" ? "brands" : "art");
+const getProjectFilter = (project: Project): ProjectFilter =>
+  project.subtitle.toLowerCase() === "for brands" || project.category.toLowerCase().includes("brand") ? "brands" : "art";
 
 const getFilteredProjects = (): Project[] =>
   projects.filter((project) => activeProjectFilter === "all" || getProjectFilter(project) === activeProjectFilter);
@@ -1328,33 +1331,30 @@ const render = (): void => {
   app.innerHTML = `
     <main>
       <header class="artist-header reveal">
-        <h1>Anna Morozova</h1>
+        <h1>Daria Slobodina</h1>
         <nav aria-label="Profile navigation">
           <a href="#overview" aria-current="page">Overview</a>
           <span class="divider" aria-hidden="true"></span>
-          <a href="https://www.instagram.com/stylist.archive" target="_blank" rel="noreferrer" aria-label="Instagram">${instagramMark()}</a>
+          <a href="https://www.instagram.com/soolntse" target="_blank" rel="noreferrer" aria-label="Instagram">${instagramMark()}</a>
         </nav>
       </header>
 
       <section class="overview reveal" id="overview" aria-labelledby="overview-title">
         <div class="overview-image">
-          <img src="${stylistImage()}" alt="Anna Morozova stylist portrait placeholder" />
+          <img src="${stylistImage()}" alt="Daria Slobodina portfolio portrait placeholder" />
         </div>
         <div class="overview-copy">
-          <h2 id="overview-title">Stylist</h2>
+          <h2 id="overview-title">Fashion / Personal Stylist</h2>
           <p>
-            Anna Morozova is a fictional stylist and image consultant working between Paris,
-            Moscow and international editorial production. Her practice moves between quiet
-            tailoring, tactile surfaces and deliberately restrained visual storytelling.
+            Daria Slobodina is a fashion and personal stylist. Her portfolio brings together
+            selected editorial, brand and personal styling projects.
           </p>
           <p>
-            Her work focuses on the tension between private interiors and public image:
-            clothes as gesture, memory, attitude and atmosphere. She develops styling
-            directions for editorials, lookbooks, campaigns and private wardrobe projects.
+            Her work explores clothes as gesture, memory, attitude and atmosphere across
+            editorials, lookbooks, campaigns and individual wardrobes.
           </p>
           <p>
-            Selected projects include independent magazine stories, emerging fashion houses,
-            boutique commercial clients and self-published archive studies.
+            This website is a visual archive of selected work.
           </p>
         </div>
       </section>
@@ -1369,13 +1369,15 @@ const render = (): void => {
 
       <section class="contact reveal" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
-        <p>Available for editorial, commercial and private styling projects.</p>
+        <p>Fashion and personal styling portfolio.</p>
         <div class="contact-links">
-          <a href="mailto:studio@example.com">studio@example.com</a>
-          <a href="https://www.instagram.com/stylist.archive" target="_blank" rel="noreferrer">@stylist.archive</a>
-          <span>Paris / Moscow / Worldwide</span>
+          <a href="https://www.instagram.com/soolntse" target="_blank" rel="noreferrer">@soolntse</a>
         </div>
       </section>
+
+      <footer class="site-footer">
+        <a href="${import.meta.env.BASE_URL}privacy/">Конфиденциальность</a>
+      </footer>
 
       <dialog class="image-viewer" data-viewer-dialog aria-labelledby="viewer-title">
         <div class="image-viewer__inner">

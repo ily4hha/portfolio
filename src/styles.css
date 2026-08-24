@@ -519,6 +519,69 @@ main {
   color: #111;
 }
 
+.site-footer {
+  padding: 0 var(--page-x) 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible,
+.privacy-back:hover,
+.privacy-back:focus-visible {
+  color: var(--ink);
+}
+
+.privacy-page {
+  width: min(100% - 2rem, 52rem);
+  margin-inline: auto;
+  padding: clamp(2rem, 7vw, 6rem) 0;
+}
+
+.privacy-page article {
+  margin-top: clamp(4rem, 9vw, 8rem);
+}
+
+.privacy-page h1 {
+  max-width: 12ch;
+  margin: 0 0 3rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 8vw, 5.8rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+}
+
+.privacy-page article > p:not(.privacy-kicker) {
+  max-width: 46rem;
+  font-family: var(--font-body);
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+  line-height: 1.8;
+}
+
+.privacy-back,
+.privacy-kicker,
+.privacy-updated {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.privacy-kicker {
+  margin-bottom: 1rem;
+}
+
+.privacy-updated {
+  margin-top: 3rem;
+}
+
 .image-viewer {
   width: min(94vw, 82rem);
   max-width: none;
