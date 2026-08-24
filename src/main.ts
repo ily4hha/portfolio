@@ -1099,7 +1099,7 @@ const carouselTemplate = (project: Project): string => {
   `;
 };
 
-const projectTemplate = (project: Project): string => {
+const projectTemplate = (project: Project, projectIndex: number): string => {
   const mainImage = getProjectImage(project, 0);
   const projectTitle = escapeHtml(project.title.toUpperCase());
   const projectSubtitle = escapeHtml(project.subtitle);
@@ -1114,7 +1114,7 @@ const projectTemplate = (project: Project): string => {
           <span>${projectMeta}</span>
         </div>
         <button class="project-main-image project-main-image--${mainImage.variant}" type="button" aria-label="Open ${projectTitle} main image" data-open-image="${project.id}" data-image-index="0">
-          <img src="${mainImage.src}" alt="${escapeHtml(mainImage.alt)}" loading="eager" decoding="async" fetchpriority="high" />
+          <img src="${mainImage.src}" alt="${escapeHtml(mainImage.alt)}" loading="${projectIndex === 0 ? "eager" : "lazy"}" decoding="async"${projectIndex === 0 ? ' fetchpriority="high"' : ""} />
         </button>
       </div>
       ${carouselTemplate(project)}
@@ -1368,7 +1368,7 @@ const render = (): void => {
           </div>
           <div class="image-viewer__stage">
             <button class="image-viewer__arrow image-viewer__arrow--prev" type="button" data-viewer-prev aria-label="Previous enlarged image">Previous</button>
-            <img data-viewer-image src="" alt="" />
+            <img data-viewer-image alt="" />
             <button class="image-viewer__arrow image-viewer__arrow--next" type="button" data-viewer-next aria-label="Next enlarged image">Next</button>
           </div>
           <div class="image-viewer__bottom">
