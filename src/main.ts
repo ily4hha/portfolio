@@ -1020,21 +1020,6 @@ const makeImage = (
   `);
 };
 
-const stylistImage = (): string =>
-  encodeSvg(`
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
-      <rect width="1600" height="1200" fill="#d9d7d0"/>
-      <rect x="0" y="0" width="1600" height="320" fill="#f2f1ec"/>
-      <rect x="600" y="260" width="470" height="650" fill="#141414"/>
-      <circle cx="835" cy="245" r="112" fill="#c9c4bc"/>
-      <rect x="380" y="420" width="190" height="560" fill="#33312e" opacity="0.86"/>
-      <rect x="1080" y="500" width="310" height="340" fill="#efede7" opacity="0.78"/>
-      <path d="M0 940 L1600 850 V1200 H0Z" fill="#f7f6f2"/>
-      <line x1="220" y1="210" x2="1390" y2="1030" stroke="#111" stroke-width="3" opacity="0.18"/>
-      <text x="1180" y="760" fill="#111" font-family="Arial Narrow, Arial, sans-serif" font-size="54" font-weight="700">AM</text>
-    </svg>
-  `);
-
 const instagramMark = (): string => `
   <span class="ig-mark" aria-hidden="true">
     <span></span>
@@ -1339,10 +1324,7 @@ const render = (): void => {
         </nav>
       </header>
 
-      <section class="overview reveal" id="overview" aria-labelledby="overview-title">
-        <div class="overview-image">
-          <img src="${stylistImage()}" alt="Daria Slobodina portfolio portrait placeholder" />
-        </div>
+      <section class="overview overview--text-only reveal" id="overview" aria-labelledby="overview-title">
         <div class="overview-copy">
           <h2 id="overview-title">Fashion / Personal Stylist</h2>
           <p>
@@ -1356,6 +1338,10 @@ const render = (): void => {
           <p>
             This website is a visual archive of selected work.
           </p>
+          <div class="overview-contact" aria-label="Contacts">
+            <span>Instagram</span>
+            <a href="https://www.instagram.com/soolntse" target="_blank" rel="noreferrer">@soolntse</a>
+          </div>
         </div>
       </section>
 
@@ -1364,14 +1350,6 @@ const render = (): void => {
         ${projectFiltersTemplate()}
         <div class="projects-list">
           ${filteredProjects.map(projectTemplate).join("")}
-        </div>
-      </section>
-
-      <section class="contact reveal" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p>Fashion and personal styling portfolio.</p>
-        <div class="contact-links">
-          <a href="https://www.instagram.com/soolntse" target="_blank" rel="noreferrer">@soolntse</a>
         </div>
       </section>
 
